@@ -1,0 +1,4 @@
+test_id,test,expected,observed,pass_fail,evidence
+T01,Normal cleaned input,483 rows and expected financial totals,483 rows; sales 699180.00; profit 244662.88,PASS,Actual cleaned dataset validation
+T02,Empty input,Empty input rejected,Input file is empty.,PASS,Actual validation function
+T03,Negative quantity,Negative quantity rejected,Quantity must be greater than zero.,PASS,Actual validation function

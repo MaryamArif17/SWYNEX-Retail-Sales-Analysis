@@ -1,0 +1,9 @@
+Total net sales: 699,180.00
+Total cost: 454,517.12
+Gross profit: 244,662.88
+Gross margin: 34.99%
+Return rate: 8.07%
+Highest-margin category: Home (36.02%)
+Lowest-margin category: Office (33.91%)
+Highest-sales month: Mar 2026 (150,400.00)
+Highest-sales region: West (195,320.00)
