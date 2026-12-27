@@ -39,11 +39,11 @@ The project also incorporates data validation, testing, and financial reconcilia
 SWYNEX-Retail-Sales-Analysis/
 │
 ├── inputs/
+│   ├── analysis-template.xlsx
 │   ├── cleaned_transactions.csv
-│   ├── retail-sales-raw.csv
 │   ├── data-dictionary.csv
-│   ├── validation-template.csv
-│   └── analysis-template.xlsx
+│   ├── retail-sales-raw.csv
+│   └── validation-template.csv
 │
 ├── outputs/
 │   ├── sales_analysis.xlsx
@@ -51,7 +51,10 @@ SWYNEX-Retail-Sales-Analysis/
 │   ├── reconciliation_results.csv
 │   └── findings.txt
 │
-├── tests/
+├── screenshots/
+│   ├── KPI-Summary.png
+│   ├── Monthly-Summary.png
+│   └── Category-Summary.png
 │
 ├── main.py
 ├── README.md
