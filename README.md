@@ -150,6 +150,20 @@ The generated Excel workbook contains the following worksheets:
 - **Regional Summary:** Regional performance comparison.
 - **Category Summary:** Category-wise profitability and returns.
 
+## 📸 Project Screenshots
+
+### 1. KPI Summary
+
+![KPI Summary](screenshots/KPI-Summary.png)
+
+### 2. Monthly Sales Analysis
+
+![Monthly Summary](screenshots/Monthly-Summary.png)
+
+### 3. Category Performance
+
+![Category Summary](screenshots/Category-Summary.png)
+
 ## 🧪 Validation & Testing
 
 Three validation scenarios were performed using the project's validation function.
