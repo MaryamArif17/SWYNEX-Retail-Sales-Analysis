@@ -185,7 +185,7 @@ The grouped sales and gross profit totals matched the corresponding overall tota
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SWYNEX-Retail-Sales-Analysis.git
+git clone https://github.com/MaryamArif17/SWYNEX-Retail-Sales-Analysis.git
 ```
 
 ### 2. Navigate to the Project Folder
